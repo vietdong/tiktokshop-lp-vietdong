@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TikTok Shop - Đai Lưng Trị Liệu Nhật Bản</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f5f5f5;
+        }
+        /* Mobile frame container for desktop view */
+        @media (min-width: 640px) {
+            .mobile-container {
+                max-width: 480px;
+                margin: 0 auto;
+                box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+                background-color: #ffffff;
+                min-height: 100vh;
+            }
+        }
+        /* TikTok brand color hex: #fe2c55 */
+        .brand-bg { background-color: #fe2c55; }
+        .brand-text { color: #fe2c55; }
+        .brand-border { border-color: #fe2c55; }
+        .dashed-border {
+            background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='8' ry='8' stroke='%23FE2C55FF' stroke-width='1.5' stroke-dasharray='6%2c 4' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+            border-radius: 8px;
+        }
+        /* Bottom sheet slide animation */
+        .bottom-sheet {
+            transition: transform 0.3s ease-out-in;
+            transform: translateY(100%);
+        }
+        .bottom-sheet.active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="text-slate-900 antialiased">
+
+    <div class="mobile-container min-h-screen bg-white pb-24 relative">
+        <!-- Top App Bar (TikTok Shop Style) -->
+        <header class="sticky top-0 z-40 bg-white border-b border-slate-100 px-4 py-3 flex justify-between items-center">
+            <button class="text-slate-800 hover:text-black">
+                <i data-lucide="arrow-left" class="w-6 h-6"></i>
+            </button>
+            <div class="flex items-center space-x-1.5 bg-slate-100 px-3 py-1.5 rounded-full text-xs font-semibold text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span>TikTok Shop Mall</span>
+            </div>
+            <div class="flex items-center space-x-3 text-slate-800">
+                <i data-lucide="share-2" class="w-6 h-6 cursor-pointer"></i>
+                <i data-lucide="shopping-cart" class="w-6 h-6 cursor-pointer relative">
+                    <span class="absolute -top-1.5 -right-1.5 bg-[#fe2c55] text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">1</span>
+                </i>
+                <i data-lucide="more-horizontal" class="w-6 h-6 cursor-pointer"></i>
+            </div>
+        </header>
+
+        <!-- Product Image Showcase (Slide) -->
+        <div class="relative bg-slate-100 aspect-square w-full overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1080&q=80" alt="Product Image" class="w-full h-full object-cover">
+            <span class="absolute bottom-4 right-4 bg-black/60 text-white text-xs px-2.5 py-1 rounded-full font-medium">1/4</span>
+        </div>
+
+        <!-- Flash Sale / Discount Header (TikTok Shop Classic Red Bar) -->
+        <div class="brand-bg text-white px-4 py-3 flex justify-between items-center">
+            <div class="flex items-baseline space-x-2">
+                <span class="text-xs bg-white text-[#fe2c55] font-extrabold px-1.5 py-0.5 rounded-sm">50% GIẢM</span>
+                <span class="text-2xl font-black">299.000đ</span>
+                <span class="text-xs line-through opacity-70">598.000đ</span>
+            </div>
+            <div class="text-right">
+                <p class="text-[10px] uppercase tracking-wider opacity-90 font-semibold">Kết thúc sau</p>
+                <div class="flex space-x-1 mt-0.5 text-xs font-bold">
+                    <span class="bg-black/30 px-1 py-0.5 rounded">02</span>:
+                    <span class="bg-black/30 px-1 py-0.5 rounded">45</span>:
+                    <span class="bg-black/30 px-1 py-0.5 rounded">18</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Title & Stats -->
+        <div class="p-4 border-b-8 border-slate-100">
+            <span class="brand-text text-xs font-bold border brand-border px-1.5 py-0.5 rounded-sm mr-1">Mall</span>
+            <h1 class="text-lg font-bold mt-1 text-slate-800 leading-snug">
+                Đai Lưng Cột Sống Trị Liệu Cao Cấp Nhật Bản - Bảo Vệ Vùng Thắt Lưng, Định Hình Tư Thế & Giảm Đau Hiệu Quả
+            </h1>
+            <div class="flex items-center space-x-3 mt-3 text-xs text-slate-500">
+                <div class="flex items-center text-amber-500 font-bold">
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-500 stroke-amber-500 mr-0.5"></i>
+                    <span>4.9</span>
+                </div>
+                <span>|</span>
+                <span>Đã bán 3.4k</span>
+                <span>|</span>
+                <span class="text-emerald-600 font-medium">Freeship toàn quốc</span>
+            </div>
+        </div>
+
+        <!-- TikTok Shop Vouchers Section -->
+        <div class="p-4 border-b-8 border-slate-100">
+            <div class="flex justify-between items-center mb-3">
+                <span class="font-bold text-sm text-slate-800">Phiếu giảm giá của cửa hàng</span>
+                <span class="text-xs brand-text font-bold flex items-center cursor-pointer">
+                    Xem tất cả <i data-lucide="chevron-right" class="w-4 h-4 ml-0.5"></i>
+                </span>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+                <!-- Voucher 1 -->
+                <div class="dashed-border p-3 flex justify-between items-center bg-rose-50/50">
+                    <div>
+                        <p class="brand-text text-sm font-extrabold">Giảm 30.000đ</p>
+                        <p class="text-[10px] text-slate-500">Đơn tối thiểu 300k</p>
+                    </div>
+                    <button onclick="claimVoucher(this, '30k')" class="brand-bg hover:opacity-90 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-sm transition">
+                        Lưu
+                    </button>
+                </div>
+                <!-- Voucher 2 -->
+                <div class="dashed-border p-3 flex justify-between items-center bg-rose-50/50">
+                    <div>
+                        <p class="brand-text text-sm font-extrabold">Freeship Xtra</p>
+                        <p class="text-[10px] text-slate-500">Đơn tối thiểu 0đ</p>
+                    </div>
+                    <button onclick="claimVoucher(this, 'Freeship')" class="brand-bg hover:opacity-90 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-sm transition">
+                        Lưu
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Delivery & Return Policies (TikTok Style) -->
+        <div class="p-4 border-b-8 border-slate-100 space-y-3">
+            <div class="flex items-start space-x-3 text-xs">
+                <i data-lucide="truck" class="w-5 h-5 text-slate-600"></i>
+                <div>
+                    <p class="font-bold text-slate-800">Vận chuyển nhanh chóng</p>
+                    <p class="text-slate-500 mt-0.5">Nhận hàng trong vòng 2-4 ngày. Miễn phí vận chuyển toàn quốc.</p>
+                </div>
+            </div>
+            <div class="flex items-start space-x-3 text-xs">
+                <i data-lucide="shield-check" class="w-5 h-5 text-emerald-600"></i>
+                <div>
+                    <p class="font-bold text-slate-800">Đảm bảo chính hãng 100%</p>
+                    <p class="text-slate-500 mt-0.5">Hoàn tiền 200% nếu phát hiện hàng giả, hàng nhái kém chất lượng.</p>
+                </div>
+            </div>
+            <div class="flex items-start space-x-3 text-xs">
+                <i data-lucide="rotate-ccw" class="w-5 h-5 text-slate-600"></i>
+                <div>
+                    <p class="font-bold text-slate-800">Trả hàng miễn phí trong 7 ngày</p>
+                    <p class="text-slate-500 mt-0.5">Hỗ trợ đổi trả nếu sản phẩm lỗi hoặc không vừa kích cỡ.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Reviews (TikTok Shop Style) -->
+        <div class="p-4 border-b-8 border-slate-100">
+            <div class="flex justify-between items-center mb-4">
+                <div>
+                    <span class="font-bold text-sm text-slate-800">Đánh giá sản phẩm</span>
+                    <span class="text-xs text-slate-500 ml-1.5">(1.2k đánh giá)</span>
+                </div>
+                <span class="text-xs text-slate-500 flex items-center cursor-pointer">
+                    99% phản hồi tích cực <i data-lucide="chevron-right" class="w-4 h-4 ml-0.5"></i>
+                </span>
+            </div>
+            <!-- Review item -->
+            <div class="space-y-3">
+                <div class="border-b border-slate-100 pb-3">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center font-bold text-xs">VD</div>
+                            <div>
+                                <p class="text-xs font-bold text-slate-800">vietdong</p>
+                                <div class="flex text-amber-500 scale-75 origin-left">
+                                    <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-500 stroke-amber-500"></i>
+                                    <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-500 stroke-amber-500"></i>
+                                    <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-500 stroke-amber-500"></i>
+                                    <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-500 stroke-amber-500"></i>
+                                    <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-500 stroke-amber-500"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="text-[10px] text-slate-400">2 ngày trước</span>
+                    </div>
+                    <p class="text-xs text-slate-700 mt-2">Đai đeo rất chắc chắn, có miếng đệm lót êm ái. Đeo vào là thấy lưng thẳng hẳn, đỡ mỏi lưng hẳn khi làm việc văn phòng. Rất đáng tiền!</p>
+                    <div class="flex space-x-2 mt-2">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=150&q=80" alt="Review image" class="w-12 h-12 object-cover rounded-md border border-slate-100">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sticky Bottom Bar (Exact TikTok Shop Action Layout) -->
+        <div class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-100 px-4 py-3 flex items-center justify-between shadow-2xl mobile-container">
+            <div class="flex space-x-4 pr-3 text-slate-600">
+                <div class="flex flex-col items-center cursor-pointer">
+                    <i data-lucide="store" class="w-5 h-5"></i>
+                    <span class="text-[9px] font-medium mt-0.5">Cửa hàng</span>
+                </div>
+                <div class="flex flex-col items-center cursor-pointer relative">
+                    <i data-lucide="message-square" class="w-5 h-5"></i>
+                    <span class="text-[9px] font-medium mt-0.5">Trò chuyện</span>
+                </div>
+            </div>
+            <div class="flex-grow flex space-x-2">
+                <button onclick="openOrderDrawer('cart')" class="w-1/2 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 rounded-lg text-sm transition">
+                    Thêm giỏ hàng
+                </button>
+                <button onclick="openOrderDrawer('buy')" class="w-1/2 brand-bg hover:opacity-90 text-white font-bold py-3 rounded-lg text-sm transition shadow-lg shadow-rose-500/20">
+                    Mua ngay
+                </button>
+            </div>
+        </div>
+
+        <!-- Interactive TikTok Shop Bottom Drawer / Order Sheet -->
+        <div id="orderDrawerOverlay" onclick="closeOrderDrawer()" class="fixed inset-0 z-50 bg-black/50 hidden transition-opacity duration-300"></div>
+        <div id="orderDrawer" class="fixed bottom-0 left-0 right-0 z-50 bg-white rounded-t-2xl shadow-2xl p-4 bottom-sheet mobile-container max-h-[85vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button onclick="closeOrderDrawer()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+
+            <!-- Product Summary -->
+            <div class="flex space-x-3 pb-4 border-b border-slate-100">
+                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=200&q=80" alt="Thumb" class="w-20 h-20 object-cover rounded-lg border border-slate-100">
+                <div class="flex flex-col justify-end">
+                    <p class="brand-text text-xl font-black">299.000đ</p>
+                    <p class="text-xs text-slate-500 mt-0.5">Kho: 245 sản phẩm</p>
+                    <p class="text-xs text-slate-800 font-semibold mt-1" id="selectedVariantText">Chọn Kích cỡ</p>
+                </div>
+            </div>
+
+            <!-- Variants Selection -->
+            <div class="py-4 border-b border-slate-100">
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2.5">Kích cỡ (Size)</h3>
+                <div class="flex flex-wrap gap-2.5" id="sizeOptions">
+                    <button onclick="selectSize(this, 'M (Lưng 60-80cm)')" class="border border-slate-200 text-slate-800 font-medium px-4 py-2 rounded-lg text-xs hover:border-black transition">M (Lưng 60-80cm)</button>
+                    <button onclick="selectSize(this, 'L (Lưng 80-95cm)')" class="border border-slate-200 text-slate-800 font-medium px-4 py-2 rounded-lg text-xs hover:border-black transition">L (Lưng 80-95cm)</button>
+                    <button onclick="selectSize(this, 'XL (Lưng 95-110cm)')" class="border border-slate-200 text-slate-800 font-medium px-4 py-2 rounded-lg text-xs hover:border-black transition">XL (Lưng 95-110cm)</button>
+                </div>
+            </div>
+
+            <!-- Quantity Selector -->
+            <div class="py-4 border-b border-slate-100 flex justify-between items-center">
+                <span class="font-bold text-sm text-slate-800">Số lượng</span>
+                <div class="flex items-center border border-slate-200 rounded-lg overflow-hidden">
+                    <button onclick="adjustQty(-1)" class="px-3 py-1.5 bg-slate-50 hover:bg-slate-100 font-bold border-r border-slate-200">-</button>
+                    <span class="px-5 py-1.5 font-bold text-sm" id="quantityVal">1</span>
+                    <button onclick="adjustQty(1)" class="px-3 py-1.5 bg-slate-50 hover:bg-slate-100 font-bold border-l border-slate-200">+</button>
+                </div>
+            </div>
+
+            <!-- Shipping Info Form (COD / Voucher Application) -->
+            <div class="py-4 space-y-3">
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-wider">Thông tin giao hàng</h3>
+                <input type="text" id="custName" placeholder="Họ và tên người nhận" class="w-full border border-slate-200 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-black">
+                <input type="tel" id="custPhone" placeholder="Số điện thoại" class="w-full border border-slate-200 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-black">
+                <input type="text" id="custAddress" placeholder="Địa chỉ chi tiết (Số nhà, Tên đường, Tỉnh/TP)" class="w-full border border-slate-200 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-black">
+                
+                <!-- Applied Voucher Info -->
+                <div class="bg-slate-50 p-3 rounded-lg flex justify-between items-center text-xs">
+                    <span class="text-slate-600 flex items-center"><i data-lucide="ticket" class="w-4 h-4 mr-1 brand-text"></i> Voucher áp dụng:</span>
+                    <span class="font-bold brand-text" id="appliedVoucherText">Chưa có voucher</span>
+                </div>
+            </div>
+
+            <!-- Submit Button inside drawer -->
+            <button onclick="submitOrder()" class="w-full brand-bg hover:opacity-90 text-white font-bold py-3.5 rounded-lg text-sm transition shadow-lg shadow-rose-500/20">
+                Xác nhận Đặt hàng (Thanh toán COD)
+            </button>
+        </div>
+
+        <!-- Success Animation Modal -->
+        <div id="successModal" class="fixed inset-0 z-50 bg-black/60 hidden flex items-center justify-center p-4">
+            <div class="bg-white rounded-2xl p-6 text-center max-w-sm w-full shadow-2xl">
+                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="check-circle-2" class="w-10 h-10 text-emerald-600"></i>
+                </div>
+                <h2 class="text-xl font-bold text-slate-800">Đặt hàng thành công!</h2>
+                <p class="text-slate-500 text-xs mt-2">Đơn hàng của bạn đang được xử lý. Mã vận đơn sẽ được cập nhật và gửi tin nhắn sớm nhất.</p>
+                <div class="mt-5 p-3.5 bg-slate-50 rounded-xl text-left text-xs space-y-1">
+                    <p class="font-semibold">Mã đơn hàng: <span class="brand-text" id="successOrderId">TTS10293</span></p>
+                    <p>Khách hàng: <span class="font-medium text-slate-800" id="successCustName">Nguyễn Văn A</span></p>
+                    <p>Sản phẩm: <span class="font-medium text-slate-800">Đai Lưng Cột Sống Nhật Bản</span></p>
+                    <p>Thanh toán: <span class="font-bold text-emerald-600" id="successOrderTotal">299.000đ (COD)</span></p>
+                </div>
+                <button onclick="closeSuccessModal()" class="w-full bg-slate-900 hover:bg-black text-white font-semibold py-3 rounded-lg text-sm mt-5 transition">
+                    Tiếp tục mua sắm
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        let selectedSize = '';
+        let quantity = 1;
+        let activeVoucher = null;
+        const basePrice = 299000;
+
+        function claimVoucher(btn, type) {
+            if (btn.innerText === "Lưu") {
+                btn.innerText = "Đã Lưu";
+                btn.classList.remove('brand-bg');
+                btn.classList.add('bg-slate-200', 'text-slate-600');
+                activeVoucher = type;
+                document.getElementById('appliedVoucherText').innerText = type === '30k' ? 'Giảm 30.000đ' : 'Miễn phí vận chuyển';
+                updateTotalPrice();
+            } else {
+                btn.innerText = "Lưu";
+                btn.classList.add('brand-bg');
+                btn.classList.remove('bg-slate-200', 'text-slate-600');
+                activeVoucher = null;
+                document.getElementById('appliedVoucherText').innerText = 'Chưa có voucher';
+                updateTotalPrice();
+            }
+        }
+
+        function updateTotalPrice() {
+            let discount = 0;
+            if (activeVoucher === '30k') {
+                discount = 30000;
+            }
+            let total = (basePrice * quantity) - discount;
+            if (total < 0) total = 0;
+            
+            // formatting price
+            const formatted = new Intl.NumberFormat('vi-VN').format(total) + 'đ';
+            document.getElementById('successOrderTotal').innerText = formatted;
+        }
+
+        function selectSize(btn, size) {
+            const buttons = document.querySelectorAll('#sizeOptions button');
+            buttons.forEach(b => {
+                b.classList.remove('brand-bg', 'text-white', 'border-[#fe2c55]');
+                b.classList.add('border-slate-200', 'text-slate-800');
+            });
+            btn.classList.remove('border-slate-200', 'text-slate-800');
+            btn.classList.add('brand-bg', 'text-white', 'border-[#fe2c55]');
+            selectedSize = size;
+            document.getElementById('selectedVariantText').innerText = `Đã chọn: ${size}`;
+        }
+
+        function adjustQty(amount) {
+            quantity += amount;
+            if (quantity < 1) quantity = 1;
+            document.getElementById('quantityVal').innerText = quantity;
+            updateTotalPrice();
+        }
+
+        function openOrderDrawer(mode) {
+            document.getElementById('orderDrawerOverlay').classList.remove('hidden');
+            document.getElementById('orderDrawer').classList.add('active');
+        }
+
+        function closeOrderDrawer() {
+            document.getElementById('orderDrawerOverlay').classList.add('hidden');
+            document.getElementById('orderDrawer').classList.remove('active');
+        }
+
+        function submitOrder() {
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const address = document.getElementById('custAddress').value.trim();
+
+            if (!selectedSize) {
+                alert('Vui lòng chọn Kích cỡ!');
+                return;
+            }
+            if (!name || !phone || !address) {
+                alert('Vui lòng điền đầy đủ thông tin giao hàng!');
+                return;
+            }
+
+            // Simulate success
+            closeOrderDrawer();
+            document.getElementById('successOrderId').innerText = 'TTS' + Math.floor(100000 + Math.random() * 900000);
+            document.getElementById('successCustName').innerText = name;
+            document.getElementById('successModal').classList.remove('hidden');
+        }
+
+        function closeSuccessModal() {
+            document.getElementById('successModal').classList.add('hidden');
+            // reset form
+            document.getElementById('custName').value = '';
+            document.getElementById('custPhone').value = '';
+            document.getElementById('custAddress').value = '';
+        }
+    </script>
+</body>
+</html>
